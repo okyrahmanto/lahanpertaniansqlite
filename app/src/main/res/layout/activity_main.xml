@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+android:orientation="vertical"
+android:layout_width="match_parent"
+android:layout_height="match_parent"
+android:id="@+id/main"
+android:padding="16dp">
+
+<EditText android:id="@+id/input_tanggal"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:hint="Tanggal"
+    android:focusable="false"/>
+
+<EditText android:id="@+id/input_suhu"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:hint="Suhu (°C)"/>
+
+<EditText android:id="@+id/input_kelembaban"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:hint="Kelembaban (%)"/>
+
+<EditText android:id="@+id/input_ph"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:hint="pH Lahan"/>
+
+<Button android:id="@+id/btn_simpan"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Simpan Data"/>
+
+<ListView android:id="@+id/list_data"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"/>
+</LinearLayout>
